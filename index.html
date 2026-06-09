@@ -1,0 +1,1577 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 夏割キャンペーン | 青山エルクリニック</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@500;700&family=Great+Vibes&family=Noto+Serif+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ── Reset & Base ── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy:       #0d1b2e;
+  --deep-blue:  #152540;
+  --mid-blue:   #1e3a5f;
+  --gold:       #c9a96e;
+  --gold-dark:  #a07c45;
+  --gold-light: #e8d5a3;
+  --silver:     #d4dce8;
+  --white:      #ffffff;
+  --off-white:  #f8f6f2;
+  --cream:      #faf7f0;
+  --light-gray: #f2f4f6;
+  --purple:      #7b5ea7;
+  --purple-light:#a47ec7;
+  --purple-pale: #f0eaf8;
+  --text-dark:  #1a1a2e;
+  --text-mid:   #4a5568;
+  --text-light: #8a9ab0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Noto Serif JP', serif;
+  background: var(--white);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* ── Utilities ── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+.gold { color: var(--gold); }
+.section-divider {
+  width: 60px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 20px auto;
+}
+
+/* ════════════════════════════════════
+   HEADER NAV
+════════════════════════════════════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 16px 40px;
+  display: flex; justify-content: space-between; align-items: center;
+  background: rgba(13,27,46,.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,169,110,.2);
+}
+
+.nav-logo {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 5px;
+  color: var(--white);
+}
+
+.nav-tel {
+  font-size: .78rem;
+  letter-spacing: 2px;
+  color: var(--silver);
+  text-decoration: none;
+}
+
+.nav-tel span {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  letter-spacing: 3px;
+}
+
+/* ════════════════════════════════════
+   HERO
+════════════════════════════════════ */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('./images/夏割メイン画像.jpg');
+  background-size: cover;
+  background-position: center center;
+  filter: brightness(.75);
+}
+
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(13,27,46,.3) 0%,
+    rgba(13,27,46,.1) 40%,
+    rgba(13,27,46,.7) 100%
+  );
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center;
+  padding: 120px 24px 80px;
+  max-width: 800px;
+}
+
+.hero-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(3rem, 9vw, 6rem);
+  color: rgba(255,255,255,.42);
+  letter-spacing: 2px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  text-shadow: 0 2px 16px rgba(255,255,255,.15);
+}
+
+.hero-natsu {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(5rem, 18vw, 12rem);
+  font-weight: 300;
+  line-height: .9;
+  color: rgba(255,255,255,.65);
+  text-shadow:
+    2px 4px 6px rgba(60,60,80,.5),
+    4px 10px 20px rgba(40,40,60,.4),
+    6px 20px 48px rgba(20,20,40,.3),
+    0 0 120px rgba(80,100,140,.2);
+  letter-spacing: 12px;
+}
+
+.hero-wari {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(3rem, 10vw, 7rem);
+  font-weight: 300;
+  color: rgba(255,255,255,.65);
+  text-shadow:
+    2px 4px 6px rgba(60,60,80,.5),
+    4px 10px 20px rgba(40,40,60,.4),
+    6px 20px 48px rgba(20,20,40,.3),
+    0 0 120px rgba(80,100,140,.2);
+  letter-spacing: 20px;
+  margin-bottom: 32px;
+}
+
+.hero-badge {
+  display: inline-block;
+  border: 1.5px solid var(--gold);
+  padding: 20px 40px;
+  margin-bottom: 28px;
+  position: relative;
+}
+
+.hero-badge::before, .hero-badge::after {
+  content: '';
+  position: absolute;
+  width: 8px; height: 8px;
+  border: 1.5px solid var(--gold);
+}
+.hero-badge::before { top: -5px; left: -5px; border-right: none; border-bottom: none; }
+.hero-badge::after  { bottom: -5px; right: -5px; border-left: none; border-top: none; }
+
+.hero-badge-label {
+  font-size: .72rem;
+  letter-spacing: 4px;
+  color: var(--gold-light);
+  margin-bottom: 8px;
+}
+
+.hero-badge-pct {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.8rem, 8vw, 5.5rem);
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+  letter-spacing: 4px;
+}
+
+.hero-badge-pct em {
+  font-style: normal;
+  font-size: 60%;
+  letter-spacing: 2px;
+}
+
+.hero-badge-period {
+  font-size: .75rem;
+  letter-spacing: 3px;
+  color: var(--silver);
+  margin-top: 8px;
+}
+
+.hero-sub {
+  font-size: .78rem;
+  letter-spacing: 5px;
+  color: var(--silver);
+  margin-bottom: 40px;
+  line-height: 2;
+}
+
+.hero-sub strong {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 4px;
+}
+
+.btn-cta {
+  display: inline-block;
+  padding: 18px 56px;
+  background: transparent;
+  border: 1.5px solid var(--gold);
+  color: var(--gold-light);
+  font-family: 'Noto Serif JP', serif;
+  font-size: .88rem;
+  letter-spacing: 5px;
+  text-decoration: none;
+  transition: all .3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-cta::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s ease;
+  z-index: -1;
+}
+
+.btn-cta:hover { color: var(--navy); }
+.btn-cta:hover::before { transform: scaleX(1); }
+
+.hero-scroll {
+  position: absolute;
+  bottom: 32px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,.4);
+  font-size: .65rem;
+  letter-spacing: 3px;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+.hero-scroll::after {
+  content: '';
+  width: 1px; height: 40px;
+  background: linear-gradient(180deg, rgba(255,255,255,.4), transparent);
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ════════════════════════════════════
+   SECTION BASE
+════════════════════════════════════ */
+section {
+  padding: 100px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: .82rem;
+  letter-spacing: 6px;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-ja {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 400;
+  letter-spacing: 4px;
+  text-align: center;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* 白セクション用ユーティリティ */
+.on-white .section-ja { color: var(--text-dark); }
+.on-navy  .section-ja { color: var(--white); }
+.on-navy  .section-en { color: var(--gold-light); }
+
+/* ════════════════════════════════════
+   CONCEPT  ← 白ベース
+════════════════════════════════════ */
+#concept {
+  background: var(--white);
+  max-width: 100%;
+  padding: 100px 24px;
+}
+
+.concept-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.concept-28 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 300;
+  color: var(--gold-dark);
+  letter-spacing: 4px;
+  line-height: 1;
+}
+
+.concept-28 span {
+  font-size: 45%;
+  letter-spacing: 8px;
+  vertical-align: middle;
+  color: var(--gold);
+}
+
+.concept-tagline {
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-weight: 300;
+  letter-spacing: 6px;
+  color: var(--text-mid);
+  margin: 20px 0 40px;
+  line-height: 2;
+}
+
+.concept-body {
+  font-size: .93rem;
+  font-weight: 300;
+  line-height: 2.4;
+  color: var(--text-mid);
+  letter-spacing: 1px;
+}
+
+/* ════════════════════════════════════
+   CAMPAIGN HIGHLIGHT  ← クリームベース
+════════════════════════════════════ */
+#campaign {
+  text-align: center;
+  padding: 80px 24px;
+  max-width: 100%;
+  background: var(--cream);
+  border-top: 1px solid rgba(201,169,110,.2);
+  border-bottom: 1px solid rgba(201,169,110,.2);
+}
+
+.campaign-inner { max-width: 900px; margin: 0 auto; }
+
+.campaign-off {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 40px 0;
+}
+
+.campaign-all {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 300;
+  color: var(--gold-dark);
+  letter-spacing: 6px;
+}
+
+.campaign-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(5rem, 15vw, 10rem);
+  font-weight: 300;
+  color: var(--gold-dark);
+  line-height: 1;
+  letter-spacing: -4px;
+}
+
+.campaign-pct {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 300;
+  color: var(--gold-dark);
+}
+
+.campaign-offword {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 300;
+  color: var(--gold);
+  letter-spacing: 4px;
+}
+
+.campaign-period {
+  display: inline-block;
+  border-top: 1px solid rgba(160,124,69,.3);
+  border-bottom: 1px solid rgba(160,124,69,.3);
+  padding: 14px 40px;
+  font-size: .82rem;
+  letter-spacing: 5px;
+  color: var(--text-mid);
+}
+
+.campaign-note {
+  margin-top: 24px;
+  font-size: .75rem;
+  color: var(--text-light);
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+/* ════════════════════════════════════
+   MENU CARDS
+════════════════════════════════════ */
+/* ── フォトカードグリッド ── */
+.menu-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+@media (max-width: 640px) { .menu-photo-grid { grid-template-columns: 1fr; gap: 16px; } }
+
+.menu-photo-card {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--white);
+  box-shadow: 0 6px 32px rgba(0,0,0,.12);
+  transition: transform .3s, box-shadow .3s;
+}
+.menu-photo-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,.18); }
+
+.menu-photo-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  opacity: .88;
+  transition: opacity .4s;
+}
+.menu-photo-card:hover .menu-photo-img { opacity: .72; }
+
+.menu-photo-body {
+  padding: 20px 24px 22px;
+  background: var(--white);
+  border-top: 2px solid var(--gold);
+}
+.menu-photo-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: .7rem;
+  letter-spacing: 4px;
+  color: var(--gold-dark);
+  margin-bottom: 4px;
+}
+.menu-photo-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.menu-photo-desc {
+  font-size: .75rem;
+  color: var(--text-mid);
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+.menu-photo-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.menu-photo-before {
+  font-size: .72rem;
+  color: #bbb;
+  text-decoration: line-through;
+}
+.menu-photo-after {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  color: var(--gold-dark);
+}
+.menu-photo-after small { font-size: 62%; }
+
+/* ── サブメニューリスト ── */
+.menu-sub-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: 24px;
+  background: #e8e0d4;
+  border: 1px solid #e8e0d4;
+  border-radius: 4px;
+  overflow: hidden;
+}
+@media (max-width: 640px) { .menu-sub-list { grid-template-columns: 1fr; } }
+
+.menu-sub-item {
+  background: var(--white);
+  padding: 22px 20px;
+  text-align: center;
+}
+.menu-sub-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: .65rem;
+  letter-spacing: 3px;
+  color: var(--gold-dark);
+  margin-bottom: 6px;
+}
+.menu-sub-title {
+  font-size: .88rem;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.menu-sub-price {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.menu-price-before {
+  font-size: .7rem;
+  color: #bbb;
+  text-decoration: line-through;
+}
+.menu-price-after {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--gold-dark);
+}
+.menu-price-after small { font-size: 65%; }
+
+.menu-more-note {
+  text-align: center;
+  margin-top: 20px;
+  font-size: .78rem;
+  color: var(--text-mid);
+  letter-spacing: 1px;
+  line-height: 2;
+}
+
+/* ════════════════════════════════════
+   PRICE TABLE  ← ライトグレーベース
+════════════════════════════════════ */
+#price {
+  max-width: 100%;
+  padding: 80px 24px;
+  background: var(--light-gray);
+}
+
+.price-inner { max-width: 1060px; margin: 0 auto; }
+
+.price-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+@media (max-width: 700px) { .price-cols { grid-template-columns: 1fr; } }
+
+.price-qr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 48px;
+  gap: 12px;
+}
+.price-qr-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+.price-qr-note {
+  font-size: .78rem;
+  color: var(--text-mid);
+  letter-spacing: 1px;
+}
+
+.price-category {
+  border-left: 2px solid rgba(160,124,69,.3);
+  padding-left: 20px;
+  margin-bottom: 36px;
+}
+
+.price-cat-name {
+  font-size: .78rem;
+  letter-spacing: 4px;
+  color: var(--gold-dark);
+  margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+
+.price-cat-name::after {
+  content: '';
+  flex: 1; height: 1px;
+  background: rgba(160,124,69,.2);
+}
+
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  gap: 12px;
+}
+
+.price-item-name {
+  font-size: .82rem;
+  font-weight: 300;
+  color: var(--text-mid);
+  letter-spacing: 1px;
+  flex: 1;
+  line-height: 1.5;
+}
+
+.price-item-prices {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.price-original {
+  font-size: .68rem;
+  color: #bbb;
+  text-decoration: line-through;
+  letter-spacing: 0;
+}
+
+.price-new {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  color: var(--gold-dark);
+  letter-spacing: 1px;
+}
+
+.price-new small { font-size: 65%; }
+
+/* ════════════════════════════════════
+   CTA BAND
+════════════════════════════════════ */
+#cta-band {
+  max-width: 100%;
+  padding: 100px 24px;
+  background: linear-gradient(135deg, var(--deep-blue), var(--navy));
+  text-align: center;
+  border-top: 1px solid rgba(201,169,110,.15);
+  border-bottom: 1px solid rgba(201,169,110,.15);
+}
+
+.cta-message {
+  font-size: clamp(1.1rem, 3vw, 1.6rem);
+  font-weight: 300;
+  letter-spacing: 5px;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+
+.cta-tel-label {
+  font-size: .72rem;
+  letter-spacing: 5px;
+  color: var(--gold);
+  margin: 32px 0 8px;
+}
+
+.cta-tel {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 300;
+  letter-spacing: 6px;
+  color: var(--white);
+  text-decoration: none;
+  display: block;
+  transition: color .3s;
+}
+
+.cta-tel:hover { color: var(--gold); }
+
+.cta-hours {
+  font-size: .75rem;
+  letter-spacing: 3px;
+  color: rgba(255,255,255,.4);
+  margin: 12px 0 40px;
+}
+
+/* ════════════════════════════════════
+   ACCESS
+════════════════════════════════════ */
+#access {
+  max-width: 820px;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.access-addr {
+  font-size: .88rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: var(--text-mid);
+  line-height: 2;
+  margin: 32px 0;
+}
+
+.access-map-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  border: 1px solid rgba(160,124,69,.5);
+  color: var(--gold-dark);
+  font-size: .78rem;
+  letter-spacing: 4px;
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.access-map-btn:hover {
+  background: rgba(160,124,69,.08);
+}
+
+/* ════════════════════════════════════
+   FOOTER
+════════════════════════════════════ */
+footer {
+  background: rgba(5,10,20,1);
+  border-top: 1px solid rgba(201,169,110,.1);
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-family: 'Noto Serif JP', serif;
+  font-size: .82rem;
+  letter-spacing: 6px;
+  color: var(--gold-light);
+  margin-bottom: 12px;
+}
+
+.footer-note {
+  font-size: .7rem;
+  color: rgba(255,255,255,.25);
+  letter-spacing: 1px;
+  line-height: 1.9;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.footer-copy {
+  font-size: .68rem;
+  color: rgba(255,255,255,.2);
+  letter-spacing: 2px;
+}
+
+.footer-sns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  margin: 20px auto 24px;
+}
+.footer-sns a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255,255,255,.45);
+  text-decoration: none;
+  font-size: .6rem;
+  letter-spacing: 1.5px;
+  transition: color .3s;
+}
+.footer-sns a:hover { color: var(--gold-light); }
+.footer-sns svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+/* ════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════ */
+@media (max-width: 600px) {
+  nav { padding: 14px 20px; }
+  .nav-tel { display: none; }
+  .hero-badge { padding: 16px 24px; }
+  section { padding: 72px 20px; }
+  .menu-grid { grid-template-columns: 1fr; gap: 1px; }
+  .campaign-off { flex-wrap: wrap; justify-content: center; }
+}
+
+/* ════════════════════════════════════
+   PURPLE BRAND ACCENT
+════════════════════════════════════ */
+
+/* セクション区切り線を紫に */
+.section-divider {
+  background: linear-gradient(90deg, transparent, var(--purple-light), transparent);
+}
+
+/* ヒーローバッジの角飾りを紫に */
+.hero-badge::before, .hero-badge::after {
+  border-color: var(--purple-light);
+}
+
+/* お悩みカード：上ボーダーを紫に */
+.worry-item {
+  border-top-color: var(--purple);
+}
+.worry-icon { color: var(--purple-light); }
+
+/* SUMMER PICKバッジを紫に */
+.menu-badge[style*="SUMMER"],
+.menu-badge:nth-child(1) { /* 2枚目 */
+  background: rgba(123,94,167,.12);
+  border-color: rgba(123,94,167,.4);
+  color: var(--purple);
+}
+
+/* 院長セクション：ネームブロックのゴールドラインを紫に */
+.doctor-name-en { color: var(--purple); }
+
+/* 料金表カテゴリ左ボーダーを紫に（偶数カテゴリ） */
+.price-category:nth-child(even) {
+  border-left-color: rgba(123,94,167,.4);
+}
+.price-category:nth-child(even) .price-cat-name {
+  color: var(--purple);
+}
+.price-category:nth-child(even) .price-cat-name::after {
+  background: rgba(123,94,167,.2);
+}
+
+/* WEB予約ボタンをホバー時に紫 */
+.btn-cta:not(.btn-cta-tel)::before { background: var(--purple); }
+.btn-cta:not(.btn-cta-tel) { border-color: var(--purple-light); color: var(--purple-light); }
+.btn-cta:not(.btn-cta-tel):hover { color: var(--white); }
+
+/* アクセスマップボタンを紫に */
+.access-map-btn {
+  border-color: rgba(123,94,167,.45);
+  color: var(--purple);
+}
+.access-map-btn:hover { background: rgba(123,94,167,.08); }
+
+/* コンセプト本文の強調を紫に */
+.concept-tagline { color: var(--purple); }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-logo">青山エルクリニック</div>
+  <a href="tel:0120034697" class="nav-tel">TEL <span>0120-034-697</span></a>
+</nav>
+
+<!-- ════ HERO ════ -->
+<section id="hero" style="max-width:100%;padding:0;">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-script">Spécialité Été</div>
+    <div class="hero-natsu">夏</div>
+    <div class="hero-wari">割</div>
+
+    <div class="hero-badge fade-in">
+      <div class="hero-badge-label">28周年の感謝を込めて</div>
+      <div class="hero-badge-pct">全治療 <em>All</em> 20<em>%off</em></div>
+      <div class="hero-badge-period">〜 2026年9月末診療日まで 〜</div>
+    </div>
+
+    <div class="hero-sub">
+      <strong>信頼の美容治療を患者様へ</strong>
+      2026 夏キャンペーンのご案内
+    </div>
+
+    <a href="#cta-band" class="btn-cta" style="width:465px;max-width:90vw;display:block;">ご予約・お問合せ</a>
+  </div>
+  <div class="hero-scroll">SCROLL</div>
+</section>
+
+<!-- ════ CONCEPT ════ -->
+<div id="concept">
+  <div class="concept-inner">
+    <div class="fade-in">
+      <div class="concept-28">28<span>周年</span></div>
+      <div class="concept-tagline">感謝を込めて、この夏だけの特別なご優待</div>
+      <div class="section-divider"></div>
+    </div>
+    <div class="concept-body fade-in">
+      青山エルクリニックは2026年、おかげさまで開院28周年を迎えます。<br>
+      長年ご愛顧いただきました患者様への深い感謝の気持ちを込めて、<br>
+      この夏、<strong style="color:var(--gold-dark);">全治療メニューを一律20%OFF</strong>にてご提供いたします。<br>
+      切らない・ダウンタイムの少ない美容医療で、<br>
+      あなたの美しさをより確かなものに。
+    </div>
+  </div>
+</div>
+
+<!-- ════ お悩み ════ -->
+<div id="worries" style="max-width:100%;padding:80px 24px;background:var(--off-white);border-top:1px solid rgba(160,124,69,.15);border-bottom:1px solid rgba(160,124,69,.15);">
+  <div style="max-width:820px;margin:0 auto;text-align:center;">
+    <div class="section-en fade-in" style="color:var(--gold-dark);">YOUR CONCERNS</div>
+    <div class="section-ja fade-in" style="color:var(--text-dark);margin-bottom:16px;">こんなお悩みはありませんか？</div>
+    <div class="section-divider"></div>
+    <div class="worries-grid fade-in">
+      <div class="worry-item">
+        <div class="worry-icon">𝄖</div>
+        <p>しわやたるみが気になるけれど、<br>どこに相談していいかわからない</p>
+      </div>
+      <div class="worry-item">
+        <div class="worry-icon">𝄖</div>
+        <p>美容医療に興味はあるけれど、<br>信頼できる医師に相談したい</p>
+      </div>
+      <div class="worry-item">
+        <div class="worry-icon">𝄖</div>
+        <p>切る治療はしたくない。<br>ダウンタイムの少ない方法を探している</p>
+      </div>
+    </div>
+    <div class="worry-close fade-in">
+      青山エルクリニックは、そのようなお悩みにお応えしてきました。<br>
+      <span style="color:var(--gold-dark);font-weight:500;">開院28年、切らない美容医療の専門クリニック</span>として、<br>
+      患者様お一人おひとりに真摯に向き合います。
+    </div>
+  </div>
+</div>
+
+<style>
+.worries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 48px 0 40px;
+}
+@media (max-width: 680px) {
+  .worries-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+.worry-item {
+  background: var(--white);
+  border: 1px solid rgba(160,124,69,.18);
+  border-top: 3px solid var(--gold);
+  padding: 32px 24px 28px;
+  border-radius: 2px;
+  position: relative;
+}
+.worry-icon {
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+  letter-spacing: 2px;
+}
+.worry-item p {
+  font-size: .88rem;
+  font-weight: 300;
+  color: var(--text-mid);
+  line-height: 2;
+  letter-spacing: 1px;
+}
+.worry-close {
+  font-size: .92rem;
+  font-weight: 300;
+  color: var(--text-mid);
+  line-height: 2.4;
+  letter-spacing: 1px;
+  padding-top: 8px;
+}
+</style>
+
+<!-- ════ 院長紹介 ════ -->
+<div id="doctor" style="max-width:100%;padding:90px 24px;background:var(--white);">
+  <div style="max-width:900px;margin:0 auto;">
+
+    <div class="section-en fade-in" style="color:var(--gold-dark);">CLINIC DIRECTOR</div>
+    <div class="section-ja fade-in" style="color:var(--text-dark);margin-bottom:8px;">全ては患者様の笑顔と満足のために</div>
+    <div class="section-divider"></div>
+
+    <!-- 動画 -->
+    <div class="doctor-video-wrap fade-in">
+      <iframe
+        src="https://www.youtube.com/embed/hk1BGouE-Ds"
+        title="青山エルクリニック 院長 杉野宏子"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- プロフィール -->
+    <div class="doctor-profile fade-in">
+      <div class="doctor-name-block">
+        <div class="doctor-name-en">Dr. Hiroko Sugino</div>
+        <div class="doctor-name-ja">院長　杉野 宏子</div>
+        <div class="doctor-title">形成外科専門医・医学博士</div>
+      </div>
+      <div class="doctor-credentials">
+        <div class="credential-item">
+          <span class="cr-label">専門領域</span>
+          <span class="cr-text">切らないしわ・たるみ治療 / HIFU / スレッドリフト / ボトックス / PRP再生医療</span>
+        </div>
+        <div class="credential-item">
+          <span class="cr-label">資　　格</span>
+          <span class="cr-text">日本形成外科学会専門医 / 医学博士</span>
+        </div>
+        <div class="credential-item">
+          <span class="cr-label">開院実績</span>
+          <span class="cr-text">1998年開院、28年にわたり青山・表参道にて美容医療を提供</span>
+        </div>
+        <div class="credential-item">
+          <span class="cr-label">診療方針</span>
+          <span class="cr-text">患者様お一人おひとりのお悩みに真摯に向き合い、切らない・ダウンタイムの少ない治療を提案いたします</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.doctor-video-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+  margin: 48px 0 52px;
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 8px 48px rgba(0,0,0,.12);
+}
+.doctor-video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.doctor-profile {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 48px;
+  align-items: start;
+  border-top: 1px solid rgba(160,124,69,.2);
+  padding-top: 40px;
+}
+@media (max-width: 640px) {
+  .doctor-profile { grid-template-columns: 1fr; gap: 24px; }
+}
+.doctor-name-block { text-align: center; padding-top: 8px; }
+.doctor-name-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  font-weight: 300;
+  letter-spacing: 3px;
+  color: var(--gold-dark);
+  margin-bottom: 10px;
+}
+.doctor-name-ja {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+.doctor-title {
+  font-size: .75rem;
+  letter-spacing: 2px;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+.doctor-credentials { display: flex; flex-direction: column; gap: 18px; }
+.credential-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  align-items: start;
+}
+.cr-label {
+  font-size: .72rem;
+  letter-spacing: 3px;
+  color: var(--gold-dark);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+.cr-text {
+  font-size: .85rem;
+  font-weight: 300;
+  color: var(--text-mid);
+  letter-spacing: 1px;
+  line-height: 1.9;
+}
+</style>
+
+<!-- ════ CAMPAIGN NUMBER ════ -->
+<div id="campaign" style="max-width:100%;padding:80px 24px;">
+  <div class="campaign-inner">
+    <div class="section-en fade-in">SUMMER CAMPAIGN 2026</div>
+    <div class="section-ja fade-in">夏割開催概要</div>
+    <div class="section-divider"></div>
+
+    <div class="campaign-off fade-in">
+      <div class="campaign-all">ALL</div>
+      <div class="campaign-num">20</div>
+      <div>
+        <div class="campaign-pct">%</div>
+        <div class="campaign-offword">OFF</div>
+      </div>
+    </div>
+
+    <div class="campaign-period fade-in">2026年7月〜9月末診療日まで</div>
+    <div class="campaign-note fade-in">
+      ※初診料・再診料・薬剤費・処置費は対象外となります<br>
+      ※バースデー割引との併用は対象外となります<br>
+      ※注射治療等別途施術代5,500円がかかります<br>
+      ※コース代金、初回特別料金は対象外です
+    </div>
+  </div>
+</div>
+
+<!-- ════ MENU ════ -->
+<section id="menu" style="background:var(--white);max-width:100%;padding:80px 24px;">
+  <div style="max-width:1100px;margin:0 auto;">
+  <div class="section-en fade-in">TREATMENT MENU</div>
+  <div class="section-ja fade-in" style="color:var(--text-dark);">夏のおすすめメニュー</div>
+  <div class="section-divider"></div>
+
+  <!-- ── フォトカード 4枚 ── -->
+  <div class="menu-photo-grid">
+
+    <div class="menu-photo-card fade-in">
+      <img class="menu-photo-img" src="./images/bnajuimage.jpg" alt="水光注射">
+      <div class="menu-photo-body">
+        <div class="menu-photo-en">SKIN BOOSTER</div>
+        <div class="menu-photo-title">水光注射・スキンブースター</div>
+        <div class="menu-photo-desc">肌の奥深くに直接成分を注入。透明感・ハリ・うるおいを高める人気の注入療法。PRP水光・BNAJU水光・ヒト胎盤歯髄幹細胞から選択可。</div>
+        <div class="menu-photo-price">
+          <span class="menu-photo-before">154,000円〜</span>
+          <span class="menu-photo-after">123,200<small>円〜</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-photo-card fade-in">
+      <img class="menu-photo-img" src="./images/ウルトラセルHIFU.jpg" alt="ウルトラセルHIFU">
+      <div class="menu-photo-body">
+        <div class="menu-photo-en">ULTRACEL [Zi] HIFU</div>
+        <div class="menu-photo-title">ウルトラセル [Zi] ハイフ</div>
+        <div class="menu-photo-desc">夏のたるみケアに最適。お顔全体のリフトアップ。アイ付きプランも20%OFF。ダウンタイムなしで即引き上げ効果を実感。</div>
+        <div class="menu-photo-price">
+          <span class="menu-photo-before">326,700円〜</span>
+          <span class="menu-photo-after">261,360<small>円〜</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-photo-card fade-in">
+      <img class="menu-photo-img" src="./images/切らない目元.jpg" alt="切らない目元治療">
+      <div class="menu-photo-body">
+        <div class="menu-photo-en">HIFU EYE</div>
+        <div class="menu-photo-title">切らない目元治療・ハイフ・アイ</div>
+        <div class="menu-photo-desc">メスを使わずに目元のたるみ・まぶたの開きを改善。繊細な目元専用のハイフ治療。EXプランでより高い効果を。</div>
+        <div class="menu-photo-price">
+          <span class="menu-photo-before">165,000円〜</span>
+          <span class="menu-photo-after">132,000<small>円〜</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-photo-card fade-in">
+      <img class="menu-photo-img" src="./images/PRPイメージ.jpg" alt="PRP再生医療">
+      <div class="menu-photo-body">
+        <div class="menu-photo-en">PRP REGENERATIVE</div>
+        <div class="menu-photo-title">PRP顔・再生医療</div>
+        <div class="menu-photo-desc">自身の血小板を活用した再生医療。肌の若返り・ハリ・くすみ改善に。1・2・3キットから選択可。育毛治療にも対応。</div>
+        <div class="menu-photo-price">
+          <span class="menu-photo-before">176,000円〜</span>
+          <span class="menu-photo-after">140,800<small>円〜</small></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── サブメニュー 3列リスト ── -->
+  <div class="menu-sub-list">
+
+    <div class="menu-sub-item fade-in">
+      <div class="menu-sub-en">BOTOX</div>
+      <div class="menu-sub-title">ボトックス治療<br>しわ・リフトアップ</div>
+      <div class="menu-sub-price">
+        <span class="menu-price-before">39,600円〜</span>
+        <span class="menu-price-after">31,680<small>円〜</small></span>
+      </div>
+    </div>
+
+    <div class="menu-sub-item fade-in">
+      <div class="menu-sub-en">HYALURONIC ACID</div>
+      <div class="menu-sub-title">ヒアルロン酸<br>しわ・たるみの定番治療</div>
+      <div class="menu-sub-price">
+        <span class="menu-price-before">83,600円〜</span>
+        <span class="menu-price-after">66,880<small>円〜</small></span>
+      </div>
+    </div>
+
+    <div class="menu-sub-item fade-in">
+      <div class="menu-sub-en">THREAD LIFT</div>
+      <div class="menu-sub-title">スレッドリフト<br>信頼のリフトアップ</div>
+      <div class="menu-sub-price">
+        <span class="menu-price-before">374,000円〜</span>
+        <span class="menu-price-after">299,200<small>円〜</small></span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="menu-more-note fade-in">
+    ＋ ベビーコラーゲン・タイタン・M22・育毛治療など <strong>全治療メニュー対象</strong>
+  </div>
+</section>
+
+<!-- ════ PRICE TABLE ════ -->
+<div id="price">
+  <div class="price-inner">
+    <div class="section-en fade-in">PRICE LIST</div>
+    <div class="section-ja fade-in" style="color:var(--text-dark);">夏割料金表</div>
+    <div class="section-divider"></div>
+
+    <div class="price-cols">
+      <!-- 左列 -->
+      <div>
+        <div class="price-category fade-in">
+          <div class="price-cat-name">水光注射（スキンブースター）</div>
+          <div class="price-item">
+            <div class="price-item-name">PRP水光 1キット</div>
+            <div class="price-item-prices">
+              <div class="price-original">209,000円</div>
+              <div class="price-new">167,200<small>円〜</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ヒト胎盤・歯髄幹細胞培養上清治療水光</div>
+            <div class="price-item-prices">
+              <div class="price-original">242,000円〜</div>
+              <div class="price-new">193,600<small>円〜</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">BNAJU水光（ブジュ）</div>
+            <div class="price-item-prices">
+              <div class="price-original">154,000円</div>
+              <div class="price-new">123,200<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">ウルトラセル [Zi] ハイフ</div>
+          <div class="price-item">
+            <div class="price-item-name">ミルフィーユリフト EX＋EXeye</div>
+            <div class="price-item-prices">
+              <div class="price-original">435,600円</div>
+              <div class="price-new">348,480<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ミルフィーユリフト ＋eye</div>
+            <div class="price-item-prices">
+              <div class="price-original">346,500円</div>
+              <div class="price-new">277,200<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ミルフィーユリフト EX</div>
+            <div class="price-item-prices">
+              <div class="price-original">326,700円</div>
+              <div class="price-new">261,360<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">ハイフ・アイ（切らない目元）</div>
+          <div class="price-item">
+            <div class="price-item-name">ハイフ・アイ EX</div>
+            <div class="price-item-prices">
+              <div class="price-original">220,000円</div>
+              <div class="price-new">176,000<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ハイフ・アイ</div>
+            <div class="price-item-prices">
+              <div class="price-original">165,000円</div>
+              <div class="price-new">132,000<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ハイフ下眼瞼</div>
+            <div class="price-item-prices">
+              <div class="price-original">77,000円</div>
+              <div class="price-new">61,600<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">BOTOX</div>
+          <div class="price-item">
+            <div class="price-item-name">眉間・額・目尻・ガミー 各1か所</div>
+            <div class="price-item-prices">
+              <div class="price-original">39,600円</div>
+              <div class="price-new">31,680<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">額と眉間セット</div>
+            <div class="price-item-prices">
+              <div class="price-original">70,400円</div>
+              <div class="price-new">56,320<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">フェイスリフトボトックス</div>
+            <div class="price-item-prices">
+              <div class="price-original">102,300円</div>
+              <div class="price-new">81,840<small>円</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右列 -->
+      <div>
+        <div class="price-category fade-in">
+          <div class="price-cat-name">ヒアルロン酸</div>
+          <div class="price-item">
+            <div class="price-item-name">RHA1</div>
+            <div class="price-item-prices">
+              <div class="price-original">83,600円</div>
+              <div class="price-new">66,880<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">RHA2</div>
+            <div class="price-item-prices">
+              <div class="price-original">88,000円</div>
+              <div class="price-new">70,400<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">RHA3</div>
+            <div class="price-item-prices">
+              <div class="price-original">99,000円</div>
+              <div class="price-new">79,200<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">スレッドリフト</div>
+          <div class="price-item">
+            <div class="price-item-name">ミントリフト</div>
+            <div class="price-item-prices">
+              <div class="price-original">374,000円</div>
+              <div class="price-new">299,200<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">APTOS® 10本</div>
+            <div class="price-item-prices">
+              <div class="price-original">570,000円</div>
+              <div class="price-new">456,000<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">サーフェスレッド 70本</div>
+            <div class="price-item-prices">
+              <div class="price-original">198,000円</div>
+              <div class="price-new">158,400<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">ベビーコラーゲン・その他</div>
+          <div class="price-item">
+            <div class="price-item-name">ベビーコラーゲン（ヒューマラジェン）</div>
+            <div class="price-item-prices">
+              <div class="price-original">137,500円</div>
+              <div class="price-new">110,000<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">タイタン 1回</div>
+            <div class="price-item-prices">
+              <div class="price-original">56,100円</div>
+              <div class="price-new">44,880<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">M22 1回</div>
+            <div class="price-item-prices">
+              <div class="price-original">36,300円</div>
+              <div class="price-new">29,040<small>円</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-category fade-in">
+          <div class="price-cat-name">育毛治療</div>
+          <div class="price-item">
+            <div class="price-item-name">オリジナルメソ</div>
+            <div class="price-item-prices">
+              <div class="price-original">49,500円</div>
+              <div class="price-new">39,600<small>円</small></div>
+            </div>
+          </div>
+          <div class="price-item">
+            <div class="price-item-name">ヒト胎盤・歯髄幹細胞培養上清 2vial</div>
+            <div class="price-item-prices">
+              <div class="price-original">297,000円</div>
+              <div class="price-new">237,600<small>円</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="price-qr-wrap fade-in">
+      <a href="https://www.aoyama-eluclinic.com/charges_2026summer/" target="_blank">
+        <img src="./images/QR_776113.png" alt="料金QRコード" class="price-qr-img">
+      </a>
+      <p class="price-qr-note"><a href="https://www.aoyama-eluclinic.com/charges_2026summer/" target="_blank" style="color:inherit;text-decoration:none;">※その他の料金はこちらから</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- ════ CTA BAND ════ -->
+<div id="cta-band">
+  <div class="cta-message fade-in">
+    この夏、青山エルクリニックで<br>美しさの一歩を踏み出しませんか
+  </div>
+  <div class="section-divider"></div>
+  <div class="cta-tel-label fade-in">ご予約・お問合せ（完全予約制）</div>
+  <a href="tel:0120034697" class="cta-tel fade-in">0120-034-697</a>
+  <div class="cta-hours fade-in">診療時間 10:00〜18:00（不定休）</div>
+  <div class="cta-btn-group fade-in">
+    <a href="https://medicaldoc.jp/reserve/m/clinicinfo/73688" target="_blank" class="btn-cta">WEB予約はこちらへ</a>
+    <a href="tel:0120034697" class="btn-cta btn-cta-tel">TEL予約 0120-034-697</a>
+  </div>
+  <div class="cta-reserve-notes fade-in">
+    ※WEB予約は確認のご返信までお時間を頂戴しています。<br>
+    ※TEL予約はすぐにご予約をおとりできます。<br>
+    ※診療日 11:00〜17:00まで受け付け
+  </div>
+</div>
+
+<style>
+.cta-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+.cta-btn-group .btn-cta {
+  width: 360px;
+  text-align: center;
+}
+@media (max-width: 420px) {
+  .cta-btn-group .btn-cta { width: 100%; }
+}
+.btn-cta-tel {
+  border-color: rgba(255,255,255,.5);
+  color: rgba(255,255,255,.85);
+}
+.btn-cta-tel::before { background: rgba(255,255,255,.15); }
+.btn-cta-tel:hover { color: var(--white); }
+.cta-reserve-notes {
+  margin-top: 24px;
+  font-size: .72rem;
+  color: rgba(255,255,255,.45);
+  letter-spacing: 1px;
+  line-height: 2.2;
+  text-align: center;
+}
+</style>
+
+<!-- ════ ACCESS ════ -->
+<section id="access" style="max-width:100%;background:var(--white);padding:80px 24px;text-align:center;">
+  <div class="section-en fade-in">ACCESS</div>
+  <div class="section-ja fade-in" style="color:var(--text-dark);">アクセス</div>
+  <div class="section-divider"></div>
+  <div class="access-addr fade-in">
+    〒107-0062<br>
+    東京都港区南青山5-10-6<br>
+    テラアシオス表参道ビル5階<br><br>
+    東京メトロ銀座線・千代田線・半蔵門線「表参道駅」より徒歩5分
+  </div>
+  <a href="https://maps.google.com/?q=東京都港区南青山5-10-6テラアシオス表参道ビル5階" target="_blank" class="access-map-btn fade-in">Google Map で開く</a>
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="footer-logo">青山エルクリニック</div>
+  <div class="footer-note">
+    ※掲載の料金はすべて税込表示です。<br>
+    ※初診料3,300円・再診料1,100円・薬剤費・処置費は夏割対象外となります。<br>
+    ※本キャンペーンは予告なく終了する場合がございます。
+  </div>
+  <div class="footer-sns">
+    <a href="https://www.aoyama-eluclinic.com/" target="_blank">
+      <!-- Globe / Website -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+      </svg>
+      公式サイト
+    </a>
+    <a href="https://www.instagram.com/aoyamaeluclinic/" target="_blank">
+      <!-- Instagram -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+      </svg>
+      Instagram
+    </a>
+    <a href="https://www.youtube.com/@aoyama-eluclinic6721" target="_blank">
+      <!-- YouTube -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
+      </svg>
+      YouTube
+    </a>
+  </div>
+  <div class="footer-copy">© 2026 青山エルクリニック All Rights Reserved.</div>
+</footer>
+
+<script>
+// Intersection Observer でフェードイン
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach((el, i) => {
+  el.style.transitionDelay = `${(i % 4) * 0.1}s`;
+  observer.observe(el);
+});
+
+// Hero の fade-in を即時
+document.querySelectorAll('#hero .fade-in').forEach(el => {
+  setTimeout(() => el.classList.add('visible'), 600);
+});
+</script>
+</body>
+</html>
+
